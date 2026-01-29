@@ -1,0 +1,9 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "Tox21 Machine Learning Data Set (JKU)",
+  "url": "https://bioinf.jku.at/research/DeepTox/tox21.html",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Institute of Bioinformatics, Johannes Kepler University Linz",
+  "citation": "Mayr, A., Klambauer, G., Unterthiner, T., & Hochreiter, S. (2016). DeepTox: Toxicity Prediction using Deep Learning. Frontiers in Environmental Science, 3, 80. doi: 10.3389/fenvs.2015.00080"
+}

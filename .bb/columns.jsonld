@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "ID",
+      "description": "Compound Identifier (e.g., NCGC ID)",
+      "dataType": "string"
+    },
+    {
+      "name": "inchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "InChIKey of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string derived from SDF",
+      "dataType": "string"
+    },
+    {
+      "name": "NR.AhR",
+      "description": "Activity against Aryl hydrocarbon receptor (AhR)",
+      "dataType": "integer",
+      "measurementTechnique": "Luciferase reporter gene assay"
+    },
+    {
+      "name": "NR.AR",
+      "description": "Activity against Androgen receptor (AR)",
+      "dataType": "integer"
+    },
+    {
+      "name": "NR.AR.LBD",
+      "description": "Activity against Androgen receptor ligand binding domain (AR-LBD)",
+      "dataType": "integer"
+    },
+    {
+      "name": "NR.Aromatase",
+      "description": "Activity against Aromatase",
+      "dataType": "integer"
+    },
+    {
+      "name": "NR.ER",
+      "description": "Activity against Estrogen receptor (ER)",
+      "dataType": "integer"
+    },
+    {
+      "name": "NR.ER.LBD",
+      "description": "Activity against Estrogen receptor ligand binding domain (ER-LBD)",
+      "dataType": "integer"
+    },
+    {
+      "name": "NR.PPAR.gamma",
+      "description": "Activity against Peroxisome proliferator-activated receptor gamma (PPARg)",
+      "dataType": "integer"
+    },
+    {
+      "name": "SR.ARE",
+      "description": "Activity against Antioxidant response element (ARE)",
+      "dataType": "integer"
+    },
+    {
+      "name": "SR.ATAD5",
+      "description": "Activity against ATPase family AAA domain-containing protein 5 (ATAD5)",
+      "dataType": "integer"
+    },
+    {
+      "name": "SR.HSE",
+      "description": "Activity against Heat shock element (HSE)",
+      "dataType": "integer"
+    },
+    {
+      "name": "SR.MMP",
+      "description": "Activity against Mitochondrial membrane potential (MMP)",
+      "dataType": "integer"
+    },
+    {
+      "name": "SR.p53",
+      "description": "Activity against Tumor suppressor p53",
+      "dataType": "integer"
+    },
+    {
+      "name": "set",
+      "description": "Dataset partition (training, test, etc.)",
+      "dataType": "string"
+    }
+  ]
+}

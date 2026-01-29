@@ -1,0 +1,6 @@
+{
+  "@context": {"@vocab": "https://schema.org/"},
+  "@type": "CreativeWork",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "usageInfo": "Data is available for download and use, derived from the Tox21 Data Challenge. Please cite the original authors."
+}

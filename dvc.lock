@@ -1,0 +1,42 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 5f4a320e1379ccea2102d533522ced63
+      size: 591
+    outs:
+    - path: download/tox21.sdf.gz
+      hash: md5
+      md5: 8c9766d359e99358c6a01e63384de890
+      size: 2816836
+    - path: download/tox21.zip
+      hash: md5
+      md5: 5e369e148c5a2fb52e6f733d06ee36c4
+      size: 36384402
+    - path: download/tox21_compoundData.csv
+      hash: md5
+      md5: 11b78cbb9aa5eb3a6d7f2f27e9157dbb
+      size: 1417796
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/tox21.sdf.gz
+      hash: md5
+      md5: 8c9766d359e99358c6a01e63384de890
+      size: 2816836
+    - path: download/tox21_compoundData.csv
+      hash: md5
+      md5: 11b78cbb9aa5eb3a6d7f2f27e9157dbb
+      size: 1417796
+    - path: stages/02_build.py
+      hash: md5
+      md5: f692ca39cd533c89c421fa29202ad896
+      size: 2069
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 83b56f171aaf2d2503f4cd33cb3459f0
+      size: 683601
